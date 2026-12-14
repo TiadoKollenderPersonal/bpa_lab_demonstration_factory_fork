@@ -1,0 +1,16 @@
+## instances in Camunda vs. rows in the event log
+"process_instance_key","process_definition_id","state","num_incidents","parent_process_instance_key","root_process_instance_key","business_id","ordernumber","productionnumber"
+"2251799813685850","BPALabBikeFactoryOrderManagement","ACTIVE","0","","2251799813685850","","""00000001""",""
+"2251799813686440","BPALabBikeFactoryShipment","ACTIVE","0","","2251799813686440","","""00000001""",""
+"2251799813686584","BPALabBikeFactoryOrderManagement","ACTIVE","0","","2251799813686584","","""00000002""",""
+"2251799813686597","BPALabBikeFactoryOrderManagement","ACTIVE","0","","2251799813686597","","""00000003""",""
+"2251799813686759","BPALabBikeFactoryProduction","ACTIVE","0","","2251799813686759","","""00000002""","""00000001"""
+"2251799813686798","BPALabBikeFactoryProduction","ACTIVE","0","","2251799813686798","","""00000003""","""00000002"""
+"2251799813686871","BPALabBikeFactoryManufacture","ACTIVE","0","","2251799813686871","","","""00000001"""
+"2251799813686900","BPALabBikeFactoryManufacture","ACTIVE","1","","2251799813686900","","","""00000002"""
+## activities per process: all vs. with orderNumber
+"process_definition_id","all_elements","with_ordernumber","still_open","with_incident"
+"BPALabBikeFactoryManufacture","19","0","2","1"
+"BPALabBikeFactoryOrderManagement","36","36","7","0"
+"BPALabBikeFactoryProduction","22","22","6","0"
+"BPALabBikeFactoryShipment","3","3","1","0"

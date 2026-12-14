@@ -1,0 +1,13 @@
+instance 2251799813686871
+   manufactureOrderCorrelation = "00000001-1"
+   productionOrderNumber = "00000001"
+   productionOrderNumber = "00000001"
+   manufactureOrderCorrelation = "00000001-1"
+   processOrderReference = "00000002-1"
+   ts = "2026-12-14T18:45:29.000"
+   state = "SHIPPED"
+instance 2251799813686900
+   manufactureOrderCorrelation = "00000002-1"
+   productionOrderNumber = "00000002"
+   productionOrderNumber = "00000002"
+   manufactureOrderCorrelation = "00000002-1"

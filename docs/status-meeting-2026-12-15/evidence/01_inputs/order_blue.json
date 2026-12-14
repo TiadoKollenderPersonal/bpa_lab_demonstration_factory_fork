@@ -1,0 +1,4 @@
+{"variables":{
+ "orderCustomer":{"firstName":"Test","lastName":"Person","name":"Test Person","email":"test@example.com","street":"Domkloster","number":"4","zip":"50667","city":"Koeln","adress":"Domkloster 4, 50667 Koeln"},
+ "offerBikeModelList":[{"title":"Ziege Mountainbike","color":"BLUE","weight":17.5,"amount":1}],
+ "orderDate":"2026-12-14","confirmationChecked":true}}

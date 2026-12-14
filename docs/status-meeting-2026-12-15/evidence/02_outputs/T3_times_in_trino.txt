@@ -1,0 +1,22 @@
+# T3: time fields in Trino, 2026-12-14T18:41:51+01:00
+
+## describe typed station table
+"Column","Type","Extra","Comment"
+"topic","varchar","",""
+"timestamp","timestamp(3)","",""
+"code","varchar","",""
+"active","boolean","",""
+"station","varchar","",""
+## typed table: receive time only
+"timestamp","station","code","active"
+"2026-12-14 17:41:45.759","sld","4","false"
+## raw table: source time from the JSON payload
+select "timestamp" as received, json_extract_scalar(payload, '$.ts') as source_ts, json_extract_scalar(payload, '$.station') as station from mongodb."ft-factory-sensor-data".mqtteventraw where topic = 'bpalab/ftfactory/f/i/state/sld' order by "timestamp" desc limit 3
+"received","source_ts","station"
+"2026-12-14 17:41:51.624","2026-12-14T17:41:51.612477746","sld"
+"2026-12-14 17:41:45.763","2026-12-14T12:00:03.000","sld"
+"2026-12-14 17:41:41.620","2026-12-14T17:41:41.608504070","sld"
+## can the two be subtracted?
+select date_diff('second', from_iso8601_timestamp(json_extract_scalar(payload,'$.ts')), "timestamp" AT TIME ZONE 'UTC') from mongodb."ft-factory-sensor-data".mqtteventraw where json_extract_scalar(payload,'$.ts') <> '' limit 1
+"_col0"
+"0"

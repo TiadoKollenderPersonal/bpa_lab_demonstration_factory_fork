@@ -1,0 +1,27 @@
+# T2: which of the sent messages were stored? 2026-12-14T18:41:49+01:00
+Sent to bpalab/ftfactory/f/i/order:
+  valid: {"ts":"2026-12-14T12:00:00.000","state":"SHIPPED","type":"GREEN","processOrderReference":"TEST-VALID-1"}
+  extra_field: {"ts":"2026-12-14T12:00:01.000","state":"SHIPPED","type":"GREEN","processOrderReference":"TEST-EXTRAFIELD-1","quality":"ok"}
+  broken: {"ts":"2026-12-14T12:00:02.000","state":"SHIPPED",
+
+## typed collection mqttEventOrder
+[
+ {
+  "topic": "bpalab/ftfactory/f/i/order",
+  "timestamp": "2026-12-14T17:41:45.247Z",
+  "state": "SHIPPED",
+  "type": "GREEN",
+  "processOrderReference": "TEST-VALID-1"
+ }
+]
+## raw collection mqttEventRaw (order topic only)
+[
+ {
+  "topic": "bpalab/ftfactory/f/i/order",
+  "payload": "{\"ts\":\"2026-12-14T12:00:00.000\",\"state\":\"SHIPPED\",\"type\":\"GREEN\",\"processOrderReference\":\"TEST-VALID-1\"}\n",
+  "timestamp": "2026-12-14T17:41:45.303Z"
+ }
+]
+## service log
+2026-12-14T17:41:45.416Z  INFO 1 --- [bpalab_mqtt_2_mongodb] [2mongodb_client] d.t.i.b.b.mqtt.MqttOrderListener         : Exception: com.fasterxml.jackson.databind.exc.UnrecognizedPropertyException: Unrecognized field "quality" (class de.thkoeln.inf.bpalab.bpa
+2026-12-14T17:41:45.576Z  INFO 1 --- [bpalab_mqtt_2_mongodb] [2mongodb_client] d.t.i.b.b.mqtt.MqttOrderListener         : Exception: com.fasterxml.jackson.core.JsonParseException: Unexpected end-of-input within/between Object entries

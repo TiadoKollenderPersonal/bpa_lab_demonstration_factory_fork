@@ -1,0 +1,11 @@
+## new sensor topic (not in the subscription list)
+"stored"
+"0"
+## outgoing factory orders (f/o/order) stored
+"stored"
+"0"
+## stored topics
+"topic","messages"
+"bpalab/ftfactory/f/i/order","2"
+"bpalab/ftfactory/f/i/state/sld","59"
+"bpalab/ftfactory/i/bme680","58"

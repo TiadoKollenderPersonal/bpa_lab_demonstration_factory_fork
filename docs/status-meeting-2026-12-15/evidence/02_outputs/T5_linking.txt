@@ -1,0 +1,14 @@
+## customer orders
+"customer_order_number","creation_date"
+"00000001","2026-12-14"
+"00000002","2026-12-14"
+"00000003","2026-12-14"
+## production orders
+"production_order_number","customer_order_number","quantity","bike_model_id"
+"00000001","00000002","1","Ziege Mountainbike"
+"00000002","00000003","1","Ziege Mountainbike"
+## bikes
+"serial_number","customer_order_number","shipped","bike_model_id"
+"41be89cb-5f5b-4798-b575-a4ff0a220c4e","00000001","false","Ziege Mountainbike"
+"98b1ac10-cbf5-49e6-b85d-6ca6f9fb2382","","false","Esel Lastenrad"
+"d9c86297-5191-48b3-8b1f-439972b63fc4","","false","Esel Lastenrad"

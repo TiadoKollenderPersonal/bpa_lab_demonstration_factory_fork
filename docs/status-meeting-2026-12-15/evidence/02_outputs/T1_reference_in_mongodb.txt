@@ -1,0 +1,4 @@
+"timestamp","topic","payload"
+"2026-12-14 17:41:45.303","bpalab/ftfactory/f/i/order","{""ts"":""2026-12-14T12:00:00.000"",""state"":""SHIPPED"",""type"":""GREEN"",""processOrderReference"":""TEST-VALID-1""}
+"
+"2026-12-14 17:45:29.913","bpalab/ftfactory/f/i/order","{""ts"":""2026-12-14T18:45:29.000"",""state"":""SHIPPED"",""type"":""BLUE"",""processOrderReference"":""00000002-1""}"

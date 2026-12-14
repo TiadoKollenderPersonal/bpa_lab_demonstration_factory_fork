@@ -1,0 +1,16 @@
+NAMES                                                                STATUS                    PORTS
+bpa_lab_demonstration_factory_fork-bpalabdockermqttmanufacturing-1   Up 12 minutes             
+bpa_lab_demonstration_factory_fork-bpalabpurchasing-1                Up 12 minutes             
+connectors                                                           Up 12 minutes (healthy)   0.0.0.0:8086->8080/tcp, [::]:8086->8080/tcp
+bpa_lab_demonstration_factory_fork-bpalabwarehouse-1                 Up 12 minutes             
+bpa_lab_demonstration_factory_fork-bpalabshipment-1                  Up 12 minutes             
+bpa_lab_demonstration_factory_fork-bpalabproductioncontrol-1         Up 12 minutes             
+bpa_lab_demonstration_factory_fork-bpalabordermanagement-1           Up 12 minutes             
+grafana                                                              Up 13 minutes             0.0.0.0:3008->3000/tcp, [::]:3008->3000/tcp
+trino                                                                Up 13 minutes (healthy)   0.0.0.0:8089->8080/tcp, [::]:8089->8080/tcp
+orchestration                                                        Up 13 minutes (healthy)   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp, 0.0.0.0:9600->9600/tcp, [::]:9600->9600/tcp, 0.0.0.0:26500->26500/tcp, [::]:26500->26500/tcp
+bpa_lab_demonstration_factory_fork-bpalabdockermqtt2mongodb-1        Up 13 minutes             
+mosquitto                                                            Up 13 minutes             0.0.0.0:1883->1883/tcp, [::]:1883->1883/tcp, 0.0.0.0:9001->9001/tcp, [::]:9001->9001/tcp
+bpa_lab_demonstration_factory_fork-mysql-secondary-1                 Up 13 minutes (healthy)   0.0.0.0:3070->3306/tcp, [::]:3070->3306/tcp
+mongodb                                                              Up 13 minutes             0.0.0.0:27017->27017/tcp, [::]:27017->27017/tcp
+bpa_lab_demonstration_factory_fork-bpalabfakefactory-1               Up 13 minutes             0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp
