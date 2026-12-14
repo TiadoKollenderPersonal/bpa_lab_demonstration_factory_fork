@@ -2,6 +2,16 @@
 
 Facts come from a local test run on 14 Dec 2026 (`main` @ `0d8c094`, FakeFactory, not the real factory). Proof: [`evidence/`](evidence/README.md).
 
+## Diagrams: before and after
+
+BEFORE is the state we tested on 14 December. AFTER is the target state if all open Jira tickets are done; it is not built yet.
+
+![Before: current state](diagrams/BPA_before.svg)
+
+![After: target state](diagrams/BPA_after.svg)
+
+PDF: [before](diagrams/BPA_before.pdf), [after](diagrams/BPA_after.pdf). Editable source (Excalidraw): [BPA_before_after.excalidraw](diagrams/BPA_before_after.excalidraw)
+
 ## 1. Decisions
 
 | Status | Decision |
