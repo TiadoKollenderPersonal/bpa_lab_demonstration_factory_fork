@@ -1,0 +1,27 @@
+# T0: first start from a fresh clone, 2026-12-14T18:41:02+01:00
+ Container orchestration Creating 
+ Container orchestration Created 
+ Container orchestration Starting 
+ Container orchestration Started 
+ Container orchestration Waiting 
+ Container orchestration Error dependency orchestration failed to start
+ Container bpa_lab_demonstration_factory_fork-bpalabdockermqttmanufacturing-1 not started: condition "service_healthy" of service "orchestration" not met 
+ Container bpa_lab_demonstration_factory_fork-bpalabshipment-1 not started: condition "service_healthy" of service "orchestration" not met 
+ Container bpa_lab_demonstration_factory_fork-bpalabpurchasing-1 not started: condition "service_healthy" of service "orchestration" not met 
+ Container bpa_lab_demonstration_factory_fork-bpalabwarehouse-1 not started: condition "service_healthy" of service "orchestration" not met 
+ Container bpa_lab_demonstration_factory_fork-bpalabproductioncontrol-1 not started: condition "service_healthy" of service "orchestration" not met 
+ Container connectors not started: condition "service_healthy" of service "orchestration" not met 
+ Container bpa_lab_demonstration_factory_fork-bpalabordermanagement-1 not started: condition "service_healthy" of service "orchestration" not met 
+dependency failed to start: container orchestration is unhealthy
+
+# orchestration log: cause
+[2026-12-14 17:40:39.338] [main] ERROR 	io.camunda.application - Failed to start application with message: Error creating bean with name 'operateModuleConfiguration': Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'brokerModuleConfiguration': Unsatisfied dependency expressed through constructor parameter 9: Error creating bean with name 'userService
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:165)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+9:    depends_on:
+10-      - mysql-secondary
+11-    volumes:
+12-      - ./driver-lib:/driver-lib:ro
+13-    networks:

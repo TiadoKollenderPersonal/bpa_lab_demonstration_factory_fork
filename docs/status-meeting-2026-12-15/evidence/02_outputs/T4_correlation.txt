@@ -1,0 +1,12 @@
+# T4: two identical BLUE orders, one factory reply
+## before reply
+instance 2251799813686871 waits at MsgRecMqttOrderShipped
+instance 2251799813686900 waits at MsgSendMqttOrder
+2251799813686467 HumCheckShippingInformation BPALabBikeFactoryShipment 2251799813686440
+## reply sent (names production order 00000002-1):
+{"ts":"2026-12-14T18:45:29.000","state":"SHIPPED","type":"BLUE","processOrderReference":"00000002-1"}
+## after reply
+instance 2251799813686871 waits at HumShowManufacturingOrder
+instance 2251799813686900 waits at MsgSendMqttOrder
+2251799813686467 HumCheckShippingInformation BPALabBikeFactoryShipment 2251799813686440
+2251799813687247 HumShowManufacturingOrder BPALabBikeFactoryManufacture 2251799813686871

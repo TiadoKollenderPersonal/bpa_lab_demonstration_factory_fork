@@ -1,0 +1,6 @@
+## new table created directly in MySQL (not through Trino), then queried in Trino, then removed
+created in MySQL
+"event_type","source_ts"
+"TEMPERATURE_TOO_HIGH","2026-12-14 17:57:28.286"
+dropped
+"Table"
